@@ -1,0 +1,118 @@
+.loader6-container {
+  height: 100vh;
+  background: #020617;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* SVG */
+.logo {
+  transform: rotate(0deg);
+}
+
+/* Path Animation */
+.path {
+  fill: none;
+  stroke: orange;
+  stroke-width: 3;
+
+  stroke-dasharray: 300;
+  stroke-dashoffset: 300;
+
+  animation: draw 3s ease-in-out infinite;
+}
+
+/* Drawing Effect */
+@keyframes draw {
+  0% {
+    stroke-dashoffset: 300;
+  }
+  50% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: 300;
+  }
+}
+
+/* Text */
+.text {
+  margin-top: 20px;
+  letter-spacing: 3px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

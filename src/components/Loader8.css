@@ -1,0 +1,142 @@
+.loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* SVG Optimization */
+.t-svg {
+  width: 80px;
+  height: 80px;
+  will-change: transform;
+}
+
+/* T Shape */
+.t-shape {
+  fill: none;
+  stroke: linear-gradient(45deg, #00E0ED, #00DA72); /* fallback */
+  stroke: #00DA72;
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+
+  /* Important for smooth animation */
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+
+  animation: draw 1.5s ease-in-out infinite;
+}
+
+/* Smooth animation */
+@keyframes draw {
+  0% {
+    stroke-dashoffset: 1;
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  60% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: 1;
+    opacity: 0;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
